@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Onboarding Delfo</title>
+<meta name="claude:search" content="Persönliche Onboarding-Seite der Agentur Konveras für die Delfo GmbH zum Start einer sechsmonatigen Meta-Ads-Beratung. Ein schlichter Willkommensbereich und ein mehrstufiger Fragebogen zu Umsatz, Zielen, Ads und Tracking mit Live-Kennzahlen. Wirkt wie ein edles Begrüßungsschreiben in Dunkelgrün, Gold und Champagner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: persönlich, warm, souverän – ein Begrüßungsbrief einer Boutique-Agentur
+   IDEA: ein schlichter, edler Fragebogen – grüner Kopf, dann direkt die Fragen
+   PICTURE: das Formular selbst als ruhige Spalte mit Fortschrittsbalken
+   COLOUR and TYPE: Konveras-Dunkelgrün #0F2B21, Gold #B8954A, Champagner #EFE6D2 · Cormorant Garamond + Jost
+   LAYOUT: dunkelgrüner Kopf über volle Breite, darunter das Formular in Schritten */
+:root{color-scheme:light dark;--bg:light-dark(#F4F6F3,#08140F);--paper:light-dark(#FFFFFF,#0F2219);--ink:light-dark(#0D1F18,#EEF1EA);--soft:light-dark(#56655E,#9FB0A6);--rose:#B8954A;--rose2:light-dark(#957330,#D9BD7C);--line:light-dark(#DDE3DC,#1F382D);--black:#0F2B21;--champ:#EFE6D2}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16.5px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--black);color:var(--champ);padding:clamp(48px,7vw,88px) 0 clamp(44px,6vw,72px);position:relative}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#8E6F2E,#E6CF92,#8E6F2E)}
+.hero h1{font-size:clamp(40px,6.4vw,68px);font-weight:400;color:var(--champ)}
+.hero h1 em{color:#E0C98F;font-style:italic}
+.hero p{max-width:720px;color:#CFD8CF;margin:22px 0 0;font-size:17px}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <h1>Willkommen, liebes Delfo-Team.</h1>
+    <a class="thumb" href="https://youtu.be/wU04ctJLTrg" target="_blank" rel="noopener" aria-label="Willkommensvideo von Nora auf YouTube ansehen">
+      <span class="glow" aria-hidden="true"></span>
+      <span class="tk" aria-hidden="true">K</span>
+      <span class="tcap"><small>Willkommensvideo</small></span>
+      <span class="tplay" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+      <span class="yt">Auf YouTube ansehen ↗</span>
+    </a>
+  </div>
+</header>
+
+<style>
+.thumb{display:block;position:relative;margin-top:30px;max-width:760px;aspect-ratio:16/9;overflow:hidden;border:1px solid #2E5444;border-radius:4px;text-decoration:none;color:var(--champ);
+ background:radial-gradient(120% 90% at 85% 20%,#1E5440 0%,#123527 45%,#0A1F17 100%);box-shadow:0 24px 60px -30px #000}
+.thumb:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.glow{position:absolute;inset:auto -10% -40% 30%;height:80%;background:radial-gradient(closest-side,rgba(230,207,146,.22),transparent);pointer-events:none}
+.tk{position:absolute;right:4%;bottom:-12%;font:italic 400 clamp(180px,34vw,360px)/1 "Cormorant Garamond",serif;color:rgba(230,207,146,.10)}
+.tcap{position:absolute;left:6%;bottom:9%;right:40%}
+.tcap small{display:block;font-size:15px;color:#E0C98F}
+.tcap b{display:block;font:500 clamp(26px,4.4vw,46px)/1.05 "Cormorant Garamond",serif}
+.tcap span{display:block;font-size:14px;color:#BFCBC2;margin-top:10px}
+.tplay{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:clamp(64px,11vw,92px);height:clamp(64px,11vw,92px);border-radius:50%;display:grid;place-items:center;padding-left:5px;
+ background:linear-gradient(135deg,#EFDBA6,#B8954A);color:#0F2B21;box-shadow:0 0 0 10px rgba(230,207,146,.12);transition:transform .25s}
+.thumb:hover .tplay{transform:translate(-50%,-50%) scale(1.07)}
+.yt{position:absolute;top:5%;right:4%;font-size:12.5px;color:#BFCBC2;background:rgba(0,0,0,.25);padding:5px 10px;border-radius:2px}
+@media(max-width:520px){.tcap{right:6%}.tcap span{display:none}.tplay{top:38%}}
+.form{padding-block:clamp(32px,5vw,56px) clamp(64px,9vw,110px)}
+.prog{display:flex;gap:6px;margin:6px 0 10px}
+.prog button{flex:1;height:4px;border:0;padding:0;background:var(--line);cursor:pointer;border-radius:2px}
+.prog button.done{background:var(--rose)}
+.prog button.cur{background:var(--ink)}
+.steplab{font-size:14px;color:var(--soft);margin-bottom:26px}
+.card{background:var(--paper);border:1px solid var(--line);padding:clamp(22px,4.5vw,48px)}
+.card h3{font-size:clamp(28px,3.6vw,36px);margin-bottom:6px}
+.card .intro{color:var(--soft);margin:0 0 28px;max-width:62ch}
+.f{margin-bottom:24px}
+.f label{display:block;font-weight:400;margin-bottom:4px;line-height:1.45}
+.f .h{display:block;font-size:13.5px;color:var(--soft);margin-bottom:8px}
+.f input,.f textarea,.f select{width:100%;font:300 16px/1.5 Jost,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:2px;padding:12px 14px;min-height:48px}
+.f textarea{min-height:110px;resize:vertical}
+.f input:focus,.f textarea:focus,.f select:focus{outline:2px solid var(--rose);outline-offset:1px;border-color:var(--rose)}
+.unit{position:relative}.unit input{padding-right:46px}.unit::after{content:attr(data-u);position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--soft);font-size:15px;white-space:nowrap}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:4px 0 26px}
+.kpi div{background:var(--bg);padding:16px}
+.kpi b{display:block;font:500 clamp(26px,3.6vw,34px)/1.05 "Cormorant Garamond",serif;color:var(--rose2);white-space:nowrap}
+.kpi span{font-size:13px;color:var(--soft)}
+@media(max-width:600px){.kpi{grid-template-columns:minmax(0,1fr)}}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap}
+.btn{font:400 15.5px Jost,sans-serif;min-height:48px;padding:0 26px;border-radius:2px;cursor:pointer;border:1px solid var(--ink);background:transparent;color:var(--ink)}
+.btn:disabled{opacity:.7;cursor:wait}
+.btn.p{background:var(--black);color:var(--champ);border-color:var(--black)}
+:root[data-theme=dark] .btn.p{background:var(--rose);border-color:var(--rose);color:#111}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.p{background:var(--rose);border-color:var(--rose);color:#111}}
+.btn:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.saved{font-size:13px;color:var(--soft)}
+.done h3{font-size:clamp(34px,5vw,48px)}
+.sum{white-space:pre-wrap;font:300 14px/1.6 Jost,sans-serif;background:var(--bg);border:1px solid var(--line);padding:18px;max-height:280px;overflow:auto;margin:20px 0}
+.mail{font-weight:400;color:var(--rose2)}
+.sub{font:500 24px/1.1 "Cormorant Garamond",serif;margin:34px 0 16px;padding-top:22px;border-top:1px solid var(--line)}
+.lbl{display:block;font-weight:400;margin-bottom:4px}
+.drop{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;min-height:76px;padding:16px 18px;border:1px dashed var(--rose);background:var(--bg);cursor:pointer;border-radius:2px;position:relative}
+.drop:focus-within{outline:2px solid var(--rose);outline-offset:1px}
+.drop input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.drop-t{font-weight:400;color:var(--rose2)}
+.thumbs{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0}
+.thumbs figure{margin:0;width:104px}.thumbs img,.thumbs .doc{width:104px;height:104px;object-fit:cover;display:grid;place-items:center;background:var(--line);border-radius:2px;font-size:13px;color:var(--soft)}
+.thumbs figcaption{font-size:12px;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:4px}
+.f .nm{margin-top:8px}
+</style>
+<section class="form wrap" id="fragebogen">
+  <div class="prog" id="prog" aria-label="Fortschritt"></div>
+  <div class="steplab" id="steplab"></div>
+  <form class="card" id="card" novalidate></form>
+</section>
+
+<script>
+{
+const MAIL="kontakt@networkzmarketing.de";
+const KUNDE="Delfo GmbH";
+const SB_URL="https://typerahkggvlgsudmqqo.supabase.co";
+const SB_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR5cGVyYWhrZ2d2bGdzdWRtcXFvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2ODY3MjIsImV4cCI6MjExMjI2MjcyMn0.iKbWVp2TLjubOvzq2q0OglAAKkC5tMiuPuUKhvid3Sg";
+const H={apikey:SB_KEY,Authorization:"Bearer "+SB_KEY};
+const slug=t=>t.toLowerCase().normalize("NFKD").replace(/[^\w.-]+/g,"-").replace(/-+/g,"-").slice(0,80);
+async function send(btn){
+ const stamp=new Date().toISOString().replace(/[:.]/g,"-"),up=[];
+ const list=Object.entries(files).flatMap(([id,arr])=>arr.map(x=>({id,x})));
+ let n=0;
+ for(const {id,x} of list){
+  n++;btn.textContent=`Dateien werden hochgeladen (${n}/${list.length}) …`;
+  const path=`${slug(KUNDE)}/${stamp}/${id}-${slug(x.name)}`;
+  const r=await fetch(`${SB_URL}/storage/v1/object/onboarding/${path}`,{method:"POST",headers:{...H,"Content-Type":x.file.type||"application/octet-stream","x-upsert":"false"},body:x.file});
+  if(!r.ok)throw new Error("upload");
+  up.push({feld:id,datei:x.name,pfad:path,beschreibung:data[id+"_name"]||""});
+ }
+ btn.textContent="Antworten werden gesendet …";
+ const r=await fetch(`${SB_URL}/rest/v1/onboarding_antworten`,{method:"POST",headers:{...H,"Content-Type":"application/json",Prefer:"return=minimal"},
+  body:JSON.stringify({kunde:KUNDE,antworten:data,dateien:up})});
+ if(!r.ok)throw new Error("insert");
+}
+const KEY="delfo-onboarding-v1";
+const steps=[
+ {t:"Über euch",i:"Damit ich weiß, mit wem ich arbeite und wer bei euch an den Ads mitwirkt.",f:[
+  {id:"name",l:"Dein Name und deine Position",row:1},{id:"kontakt",l:"E-Mail und Handynummer",h:"Für unsere WhatsApp-Gruppe.",row:1},
+  {id:"team",l:"Wer ist außer dir noch beteiligt?",h:"Name, Rolle und wofür die Person zuständig ist.",ta:1},
+  {id:"beschreibung",l:"Beschreib Delfo so, wie du es einer neuen Mitarbeiterin erklären würdest.",h:"Was verkauft ihr, an wen, über welche Kanäle: Onlineshop, Filiale Ulm, B2B, Franchise.",ta:1}]},
+ {t:"Eure Zahlen",i:"Die Basis für alles, was wir messen. Bitte die Werte vom letzten vollen Monat, November 2026.",f:[
+  {id:"umsatz_gesamt",l:"Umsatz gesamt im November",u:"€",n:1,row:1},{id:"umsatz_shop",l:"davon Onlineshop",u:"€",n:1,row:1},
+  {id:"umsatz_filiale",l:"davon Filiale(n)",u:"€",n:1,row:1},{id:"umsatz_b2b",l:"davon B2B / Großhandel",u:"€",n:1,row:1},
+  {id:"bestellungen",l:"Anzahl Bestellungen im Onlineshop",u:"Stk.",n:1,row:1},{id:"werbebudget",l:"Werbebudget Meta im November",u:"€",n:1,row:1},
+  {kpi:1},
+  {id:"marge",l:"Was bleibt euch ungefähr pro Bestellung?",h:"Nach Ware und Versand. Grob reicht.",u:"€",n:1,row:1},{id:"vorjahr",l:"Umsatz Onlineshop im November 2025",h:"Falls ihr es wisst, für den Vergleich.",u:"€",n:1,row:1},
+  {id:"bester_monat",l:"Euer bisher stärkster Monat, und warum?",ta:1}]},
+ {t:"Ziele",i:"Wohin soll es gehen? Je konkreter, desto klarer können wir jede Woche entscheiden.",f:[
+  {id:"ziel_umsatz",l:"Monatlicher Onlineshop-Umsatz in sechs Monaten",u:"€",n:1,row:1},{id:"ziel_budget",l:"Werbebudget, das dann möglich wäre",u:"€",n:1,row:1},
+  {id:"bestseller",l:"Welche Produkte und Pakete sollen stärker verkauft werden?",h:"Zum Beispiel Bravalua, Festa Paket, Arancini, Probierpaket.",ta:1},
+  {id:"termine",l:"Welche Termine und Aktionen stehen bis Juni an?",h:"Weihnachten mit eurem letzten Bestelltag, Valentinstag, Ostern, neue Produkte.",ta:1},
+  {id:"erfolg",l:"Woran merkst du im Juni, dass sich unsere Zusammenarbeit richtig gelohnt hat?",ta:1}]},
+ {t:"Marke & Produkte",i:"Lade hier eure wichtigsten Dateien hoch und benenne sie. So habe ich alles für Creatives und Ads an einem Ort.",f:[
+  {id:"logo",l:"Euer Logo",h:"Am besten als PNG mit transparentem Hintergrund oder als SVG.",file:1},
+  {id:"farben",l:"Eure Markenfarben",h:"Hex-Codes, falls vorhanden, z. B. #0F2B21.",row:1},{id:"schriften",l:"Eure Schriften",h:"Falls ihr feste Schriften nutzt.",row:1},
+  {head:"Winning Product 1"},{id:"p1_name",l:"Name des Produkts",row:1},{id:"p1_preis",l:"Preis",u:"€",row:1},{id:"p1_warum",l:"Warum verkauft es sich so gut?",ta:1},{id:"p1_bild",l:"Produktfoto",file:1},
+  {head:"Winning Product 2"},{id:"p2_name",l:"Name des Produkts",row:1},{id:"p2_preis",l:"Preis",u:"€",row:1},{id:"p2_warum",l:"Warum verkauft es sich so gut?",ta:1},{id:"p2_bild",l:"Produktfoto",file:1},
+  {head:"Winning Product 3"},{id:"p3_name",l:"Name des Produkts",row:1},{id:"p3_preis",l:"Preis",u:"€",row:1},{id:"p3_warum",l:"Warum verkauft es sich so gut?",ta:1},{id:"p3_bild",l:"Produktfoto",file:1},
+  {head:"Weiteres Material"},{id:"top_creative",l:"Eure besten Anzeigen oder Videos",h:"Lade sie hoch und schreib kurz dazu, welche es sind.",file:1,multi:1},
+  {id:"ordner",l:"Link zu eurem Material-Ordner",h:"Google Drive, Dropbox oder WeTransfer: am einfachsten für große Videos."}]},
+ {t:"Ads & Tracking",i:"Damit ich verstehe, wie eure Ads heute entstehen und ob wir den Zahlen in Meta trauen können.",f:[
+  {id:"betreuung",l:"Wer schaltet die Ads, und wie viele Stunden pro Woche sind dafür da?",row:1},{id:"shopsystem",l:"Welches Shopsystem nutzt ihr?",h:"Shopify, WooCommerce, Shopware …",row:1},
+  {id:"tracking",l:"Sind Meta-Pixel und Conversions API eingerichtet? Von wem?",h:"„Weiß ich nicht“ ist auch eine gute Antwort.",ta:1},
+  {id:"abgleich",l:"Was zeigt euer Shop für den 20. bis 27. November?",h:"Gab es dort Bestellungen, die Meta nicht gezählt hat? Oder war auch im Shop Ruhe?",ta:1},
+  {id:"learnings",l:"Was hat bisher besonders gut funktioniert, und was gar nicht?",h:"Kampagnen, Anzeigen, Angebote, Rabattcodes wie KORB15.",ta:1}]},
+ {t:"Creatives",i:"Eure besten Verkäufer sind Videos. Lass uns schauen, was ihr habt und was möglich ist.",f:[
+  {id:"produktion",l:"Wer produziert eure Bilder und Videos, und wie oft entsteht Neues?",ta:1},
+  {id:"material",l:"Welches Material liegt noch ungenutzt bei euch?",h:"Rohmaterial vom „Italien Urlaub“-Dreh, Produktvideos, Kundenstimmen, Filial-Aufnahmen.",ta:1},
+  {id:"gesichter",l:"Gibt es jemanden bei euch, der gern vor der Kamera steht?",row:1},{id:"tabu",l:"Gibt es Dinge, die in euren Ads tabu sind?",row:1}]},
+ {t:"Zum Schluss",i:"Alles, was sonst noch wichtig ist.",f:[
+  {id:"wichtig",l:"Was ist dir in unserer Zusammenarbeit besonders wichtig?",ta:1},
+  {id:"sorgen",l:"Gibt es etwas, das dir bei Ads gerade Sorgen macht?",ta:1},
+  {id:"call",l:"Welche Tage und Uhrzeiten passen euch für unseren wöchentlichen Call?",row:1},{id:"sonst",l:"Sonst noch etwas?",row:1}]}
+];
+let data={},cur=0;const files={};
+try{data=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const num=k=>{const v=parseFloat(String(data[k]||"").replace(/\./g,"").replace(",","."));return isFinite(v)?v:null};
+const eur=v=>v==null?"–":v.toLocaleString("de-DE",{maximumFractionDigits:v<100?2:0})+" €";
+const card=document.getElementById("card"),prog=document.getElementById("prog"),lab=document.getElementById("steplab");
+
+function field(f){
+ if(f.kpi)return `<div class="kpi" id="kpi"></div>`;
+ if(f.head)return `<h4 class="sub">${esc(f.head)}</h4>`;
+ if(f.file){const n=files[f.id]||[];return `<div class="f"><span class="lbl">${esc(f.l)}</span>${f.h?`<span class="h">${esc(f.h)}</span>`:""}
+  <label class="drop" for="${f.id}"><input type="file" id="${f.id}" data-file="${f.id}" ${f.multi?"multiple":""} accept="image/*,video/*,.pdf,.svg">
+  <span class="drop-t">${n.length?"Andere Datei wählen":"Datei auswählen"}</span><span class="h" style="margin:0">oder hierher ziehen</span></label>
+  <div class="thumbs" id="t_${f.id}">${thumbs(f.id)}</div>
+  <input class="nm" placeholder="Name bzw. Beschreibung der Datei" name="${f.id}_name" value="${esc(data[f.id+"_name"])}" aria-label="Name der Datei"></div>`}
+ const v=esc(data[f.id]),h=f.h?`<span class="h">${esc(f.h)}</span>`:"";
+ const inp=f.ta?`<textarea id="${f.id}" name="${f.id}">${v}</textarea>`
+  :`<input id="${f.id}" name="${f.id}" value="${v}" ${f.n?'inputmode="decimal" autocomplete="off"':""}>`;
+ return `<div class="f"><label for="${f.id}">${esc(f.l)}</label>${h}${f.u?`<div class="unit" data-u="${esc(f.u)}">${inp}</div>`:inp}</div>`;
+}
+function thumbs(id){return (files[id]||[]).map(x=>`<figure>${x.url?`<img src="${x.url}" alt="">`:`<span class="doc">${esc(x.name.split(".").pop().toUpperCase())}</span>`}<figcaption>${esc(x.name)}</figcaption></figure>`).join("")}
+function group(fs){let out="",buf=[];const flush=()=>{if(buf.length){out+=`<div class="row">${buf.join("")}</div>`;buf=[]}};
+ for(const f of fs){if(f.head){flush();out+=field(f);continue}if(f.row){buf.push(field(f));if(buf.length==2)flush()}else{flush();out+=field(f)}}flush();return out}
+function kpi(){const el=document.getElementById("kpi");if(!el)return;
+ const s=num("umsatz_shop"),b=num("bestellungen"),w=num("werbebudget");
+ const aov=s&&b?s/b:null,roas=s&&w?s/w:null,cpo=w&&b?w/b:null;
+ el.innerHTML=`<div><b>${aov==null?"–":eur(aov)}</b><span>Ø Warenkorbwert</span></div><div><b>${roas==null?"–":roas.toLocaleString("de-DE",{maximumFractionDigits:1})+"×"}</b><span>Umsatz Shop je Werbe-Euro</span></div><div><b>${cpo==null?"–":eur(cpo)}</b><span>Werbekosten je Bestellung</span></div>`}
+function render(){
+ const s=steps[cur];
+ prog.innerHTML=steps.map((x,i)=>`<button type="button" aria-label="Schritt ${i+1}: ${esc(x.t)}" class="${i<cur?"done":i==cur?"cur":""}" data-s="${i}"></button>`).join("");
+ lab.textContent=`Schritt ${cur+1} von ${steps.length} · ${s.t}`;
+ card.innerHTML=`<h3>${esc(s.t)}</h3><p class="intro">${esc(s.i)}</p>${group(s.f)}
+  <div class="nav">${cur?`<button type="button" class="btn" id="back">Zurück</button>`:"<span></span>"}<span class="saved" id="saved"></span>
+  <button type="submit" class="btn p">${cur==steps.length-1?"Onboarding abschließen":"Weiter"}</button></div>`;
+ kpi();
+}
+function summary(){let t="ONBOARDING DELFO GMBH\n\n";for(const s of steps){t+=`— ${s.t.toUpperCase()} —\n`;for(const f of s.f){if(f.kpi)continue;if(f.head){t+=`· ${f.head}\n`;continue}const v=(data[f.id]||"").trim();
+ if(f.file){const nm=(data[f.id+"_name"]||"").trim();t+=`${f.l}:\n${v?"Datei: "+v+(nm?" – "+nm:""):"–"}\n\n`;continue}
+ t+=`${f.l}${f.u?` (${f.u})`:""}:\n${v||"–"}\n\n`}}return t}
+function allFiles(){return Object.values(files).flat()}
+function finish(ok){
+ prog.innerHTML=steps.map(()=>`<button type="button" class="done" tabindex="-1"></button>`).join("");lab.textContent="Fertig";
+ const sub=encodeURIComponent("Onboarding Delfo GmbH"),body=encodeURIComponent(summary()).slice(0,1800);
+ card.innerHTML=`<div class="done"><h3>Danke dir, das war's!</h3>
+ <p class="intro">${ok?"Deine Antworten und Dateien sind bei mir angekommen. Ich bereite mich damit auf unseren ersten Call vor und melde mich bei dir.":"Beim Senden hat etwas nicht geklappt. "+"Ein letzter Klick: Schick mir deine Antworten bitte per E-Mail. Am einfachsten über den Button, oder du kopierst sie und schickst sie an <span class=\"mail\">"+MAIL+"</span>."}</p>
+ ${ok?`<p class="saved">Bis ganz bald! Nora</p></div>`:`<div class="nav" style="justify-content:flex-start"><a class="btn p" style="display:inline-flex;align-items:center;text-decoration:none" href="mailto:${MAIL}?subject=${sub}&body=${body}">Per E-Mail senden</a>
+ <button type="button" class="btn" id="copy">Antworten kopieren</button><button type="button" class="btn" id="edit">Noch etwas ändern</button></div>
+ ${!ok&&allFiles().length?`<p class="intro" style="margin-top:22px"><b style="font-weight:500">Wichtig:</b> Eure ${allFiles().length} ausgewählten Dateien werden nicht automatisch mitgeschickt. Bitte hängt sie an die E-Mail an oder legt sie in euren Material-Ordner: ${allFiles().map(x=>esc(x.name)).join(", ")}.</p>`:""}<div class="sum" id="sum"></div><p class="saved">Bis ganz bald! Nora</p></div>`}`;
+ const sm=document.getElementById("sum");if(sm)sm.textContent=summary();
+}
+card.addEventListener("change",e=>{const id=e.target.dataset.file;if(!id)return;
+ files[id]=[...e.target.files].map(f=>({name:f.name,url:f.type.startsWith("image/")?URL.createObjectURL(f):"",file:f}));
+ data[id]=files[id].map(x=>x.name).join(", ");try{localStorage.setItem(KEY,JSON.stringify(data))}catch(x){}
+ document.getElementById("t_"+id).innerHTML=thumbs(id)});
+card.addEventListener("input",e=>{if(!e.target.name)return;data[e.target.name]=e.target.value;try{localStorage.setItem(KEY,JSON.stringify(data))}catch(x){}
+ const sv=document.getElementById("saved");if(sv)sv.textContent="Zwischengespeichert";kpi()});
+card.addEventListener("submit",async e=>{e.preventDefault();
+ if(cur<steps.length-1){cur++;render();document.getElementById("fragebogen").scrollIntoView({behavior:"smooth"});return}
+ const btn=card.querySelector('button[type=submit]');btn.disabled=true;
+ let ok=false;try{await send(btn);ok=true;try{localStorage.removeItem(KEY)}catch(x){}}catch(x){ok=false}
+ finish(ok);document.getElementById("fragebogen").scrollIntoView({behavior:"smooth"});
+});
+card.addEventListener("click",async e=>{
+ if(e.target.id=="back"){cur--;render()}
+ if(e.target.id=="edit"){cur=0;render()}
+ if(e.target.id=="copy"){try{await navigator.clipboard.writeText(summary());e.target.textContent="Kopiert ✓"}catch(x){e.target.textContent="Bitte manuell markieren"}}
+});
+prog.addEventListener("click",e=>{const s=e.target.dataset.s;if(s!=null){cur=+s;render()}});
+render();
+}
+</script>
+</body>
+</html>
